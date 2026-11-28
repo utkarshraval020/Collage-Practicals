@@ -1,0 +1,7 @@
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 3\Practical 3\bin\Debug\Practical 3.exe.config
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 3\Practical 3\bin\Debug\Practical 3.exe
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 3\Practical 3\bin\Debug\Practical 3.pdb
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 3\Practical 3\obj\Debug\Practical 3.csproj.AssemblyReference.cache
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 3\Practical 3\obj\Debug\Practical 3.csproj.CoreCompileInputs.cache
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 3\Practical 3\obj\Debug\Practical 3.exe
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 3\Practical 3\obj\Debug\Practical 3.pdb
