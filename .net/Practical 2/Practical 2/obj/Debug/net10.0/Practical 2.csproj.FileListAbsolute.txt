@@ -1,0 +1,17 @@
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 2\Practical 2\bin\Debug\net10.0\Practical 2.exe
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 2\Practical 2\bin\Debug\net10.0\Practical 2.deps.json
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 2\Practical 2\bin\Debug\net10.0\Practical 2.runtimeconfig.json
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 2\Practical 2\bin\Debug\net10.0\Practical 2.dll
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 2\Practical 2\bin\Debug\net10.0\Practical 2.pdb
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 2\Practical 2\obj\Debug\net10.0\Practical 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 2\Practical 2\obj\Debug\net10.0\Practical 2.AssemblyInfoInputs.cache
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 2\Practical 2\obj\Debug\net10.0\Practical 2.AssemblyInfo.cs
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 2\Practical 2\obj\Debug\net10.0\Practical 2.csproj.CoreCompileInputs.cache
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 2\Practical 2\obj\Debug\net10.0\Practical 2.dll
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 2\Practical 2\obj\Debug\net10.0\refint\Practical 2.dll
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 2\Practical 2\obj\Debug\net10.0\Practical 2.pdb
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 2\Practical 2\obj\Debug\net10.0\Practical 2.genruntimeconfig.cache
+C:\Users\Reep\OneDrive\Desktop\MARWADI UNIVERSITY\.NET\Practicals\Practical 2\Practical 2\obj\Debug\net10.0\ref\Practical 2.dll
+D:\SEM 5\Reep\dot net\Practical 2\Practical 2\obj\Debug\net10.0\Practical 2.dll
+D:\SEM 5\Reep\dot net\Practical 2\Practical 2\obj\Debug\net10.0\refint\Practical 2.dll
+D:\SEM 5\Reep\dot net\Practical 2\Practical 2\obj\Debug\net10.0\Practical 2.pdb
